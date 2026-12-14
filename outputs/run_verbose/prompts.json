@@ -24,5 +24,6 @@
   "architectures": [
     "multi_agent",
     "single_agent"
-  ]
+  ],
+  "cache_bust_prefix_v4": "[run-nonce: <uuid4 hex>]\\n (préfixé au prompt système, run verbeux v4 uniquement)"
 }
