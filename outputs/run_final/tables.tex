@@ -1,0 +1,313 @@
+\begin{table}[!t]
+\centering
+\caption{Measured token usage per alert (mean, SD between alerts, 95\% CI from a cluster bootstrap over alerts)}
+\label{tab:tokens}
+\begin{tabular}{lllllllllllll}
+\hline
+index & model & metric & n\_alerts & n\_runs & mean & sd\_between\_alerts & sd\_within\_alert & min & median & max & ci95\_low & ci95\_high \\
+\hline
+1 & gpt-4o-2024-08-06\_multi\_agent & prompt\_tokens & 75 & 225 & 1157 & 123.1 & 29.93 & 933 & 1165 & 1512 & 1129 & 1185 \\
+2 & gpt-4o-2024-08-06\_multi\_agent & completion\_tokens & 75 & 225 & 986.2 & 99.27 & 29.51 & 790 & 1016 & 1182 & 962.3 & 1008 \\
+3 & gpt-4o-2024-08-06\_multi\_agent & total\_tokens & 75 & 225 & 2143 & 219.5 & 54.38 & 1732 & 2187 & 2692 & 2095 & 2191 \\
+6 & gpt-4o-2024-08-06\_single\_agent & prompt\_tokens & 75 & 225 & 207.5 & 3.068 & 0 & 202 & 207 & 217 & 206.8 & 208.2 \\
+7 & gpt-4o-2024-08-06\_single\_agent & completion\_tokens & 75 & 225 & 356 & 69.31 & 21.92 & 235 & 368 & 518 & 340.2 & 371.9 \\
+8 & gpt-4o-2024-08-06\_single\_agent & total\_tokens & 75 & 225 & 563.5 & 67.65 & 21.92 & 443 & 573 & 725 & 547.8 & 578.3 \\
+11 & gpt-4o-mini-2024-07-18\_multi\_agent & prompt\_tokens & 75 & 225 & 1196 & 193.5 & 42.87 & 906 & 1144 & 1566 & 1153 & 1238 \\
+12 & gpt-4o-mini-2024-07-18\_multi\_agent & completion\_tokens & 75 & 225 & 1026 & 143.3 & 32.52 & 764 & 1040 & 1294 & 994.2 & 1057 \\
+13 & gpt-4o-mini-2024-07-18\_multi\_agent & total\_tokens & 75 & 225 & 2222 & 335 & 73.25 & 1703 & 2182 & 2860 & 2147 & 2298 \\
+16 & gpt-4o-mini-2024-07-18\_single\_agent & prompt\_tokens & 75 & 225 & 207.5 & 3.068 & 0 & 202 & 207 & 217 & 206.8 & 208.2 \\
+17 & gpt-4o-mini-2024-07-18\_single\_agent & completion\_tokens & 75 & 225 & 350.9 & 60.12 & 18.87 & 224 & 365 & 477 & 337.4 & 363.8 \\
+18 & gpt-4o-mini-2024-07-18\_single\_agent & total\_tokens & 75 & 225 & 558.4 & 58.91 & 18.87 & 433 & 571 & 686 & 545.2 & 571.6 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Triage quality against ground truth, per repeat}
+\label{tab:quality}
+\begin{tabular}{lllllllllllllllllll}
+\hline
+repeat & n & accuracy & precision & recall & f1 & TP & FP & TN & FN & mitre\_precision & mitre\_recall & mitre\_f1\_micro & mitre\_jaccard & mitre\_precision\_macro\_mal & mitre\_recall\_macro\_mal & mitre\_jaccard\_mal & mitre\_exact\_match\_mal & benign\_with\_techniques\_rate \\
+\hline
+1 & 75 & 1.000 & 1.000 & 1.000 & 1.000 & 50 & 0 & 25 & 0 & 0.562 & 0.787 & 0.656 & 0.574 & 0.680 & 0.803 & 0.620 & 0.380 & 0.160 \\
+2 & 75 & 1.000 & 1.000 & 1.000 & 1.000 & 50 & 0 & 25 & 0 & 0.571 & 0.800 & 0.667 & 0.591 & 0.701 & 0.813 & 0.650 & 0.460 & 0.200 \\
+3 & 75 & 1.000 & 1.000 & 1.000 & 1.000 & 50 & 0 & 25 & 0 & 0.576 & 0.760 & 0.655 & 0.599 & 0.717 & 0.783 & 0.635 & 0.420 & 0.120 \\
+1 & 75 & 1.000 & 1.000 & 1.000 & 1.000 & 50 & 0 & 25 & 0 & 0.644 & 0.747 & 0.691 & 0.617 & 0.693 & 0.773 & 0.617 & 0.380 & 0.000 \\
+2 & 75 & 1.000 & 1.000 & 1.000 & 1.000 & 50 & 0 & 25 & 0 & 0.659 & 0.773 & 0.712 & 0.640 & 0.703 & 0.793 & 0.640 & 0.420 & 0.000 \\
+3 & 75 & 1.000 & 1.000 & 1.000 & 1.000 & 50 & 0 & 25 & 0 & 0.607 & 0.720 & 0.659 & 0.593 & 0.663 & 0.733 & 0.593 & 0.380 & 0.000 \\
+1 & 75 & 0.973 & 0.980 & 0.980 & 0.980 & 49 & 1 & 24 & 1 & 0.304 & 0.560 & 0.394 & 0.373 & 0.478 & 0.597 & 0.388 & 0.200 & 0.080 \\
+2 & 75 & 0.973 & 0.980 & 0.980 & 0.980 & 49 & 1 & 24 & 1 & 0.302 & 0.560 & 0.393 & 0.382 & 0.473 & 0.587 & 0.390 & 0.220 & 0.040 \\
+3 & 75 & 0.973 & 0.980 & 0.980 & 0.980 & 49 & 1 & 24 & 1 & 0.306 & 0.587 & 0.402 & 0.368 & 0.465 & 0.607 & 0.383 & 0.200 & 0.080 \\
+1 & 75 & 0.960 & 0.961 & 0.980 & 0.970 & 49 & 2 & 23 & 1 & 0.422 & 0.507 & 0.461 & 0.396 & 0.510 & 0.537 & 0.412 & 0.200 & 0.080 \\
+2 & 75 & 0.973 & 0.962 & 1.000 & 0.980 & 50 & 2 & 23 & 0 & 0.449 & 0.533 & 0.488 & 0.441 & 0.560 & 0.567 & 0.458 & 0.260 & 0.080 \\
+3 & 75 & 0.973 & 0.962 & 1.000 & 0.980 & 50 & 2 & 23 & 0 & 0.442 & 0.507 & 0.472 & 0.429 & 0.553 & 0.547 & 0.446 & 0.240 & 0.080 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Reconciliation of query- and token-based energy estimators}
+\label{tab:recon}
+\begin{tabular}{lllll}
+\hline
+index & gpt-4o-2024-08-06\_multi\_agent & gpt-4o-2024-08-06\_single\_agent & gpt-4o-mini-2024-07-18\_multi\_agent & gpt-4o-mini-2024-07-18\_single\_agent \\
+\hline
+nature & ESTIMÉ (à partir de tokens MESURÉS) & ESTIMÉ (à partir de tokens MESURÉS) & ESTIMÉ (à partir de tokens MESURÉS) & ESTIMÉ (à partir de tokens MESURÉS) \\
+E1\_Wh/alerte & 1.24 & 0.31 & 1.691 & 0.4229 \\
+E1-ajusté (Jegham T4) Wh/alerte & 1.585 & 0.491 & 2.011 & 0.6743 \\
+E2\_Wh/alerte & 1.238 & 0.417 & 1.287 & 0.4115 \\
+rapport E2/E1 & 0.998 & 1.345 & 0.7606 & 0.9731 \\
+tokens effectifs observés / requête & 284.1 & 383 & 295.4 & 377.9 \\
+tokens effectifs implicites dans [6] / requête & 284.7 & 284.7 & 388.3 & 388.3 \\
+rapport des tailles (= E2/E1) & 0.998 & 1.345 & 0.7606 & 0.9731 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{CO$_2$ reduction (\%) with Monte Carlo 95\% interval}
+\label{tab:reduction}
+\begin{tabular}{lllllll}
+\hline
+IA & référence & p2.5 & médiane & p97.5 & P(réduction>0) & central (déterministe) \\
+\hline
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & -61.29 & 29.74 & 70.83 & 0.7835 & 19.59 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & -79.07 & 27.68 & 70.51 & 0.7524 & 15.59 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & 51.36 & 83.46 & 94 & 0.9996 & 75.88 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & -62.58 & 28.91 & 70.5 & 0.777 & 19.58 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & 55.04 & 83.99 & 94.07 & 1 & 77.02 \\
+IA seule (E2) & Humain – investigation complète & 96.72 & 99.33 & 99.83 & 1 & 98.45 \\
+IA seule (E1) & Humain – investigation complète & 96.04 & 99.19 & 99.79 & 1 & 98.45 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & -57.39 & 31.79 & 72.86 & 0.8125 & 23.28 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & -57.39 & 31.79 & 72.86 & 0.8125 & 23.28 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & 57.18 & 84.44 & 94.53 & 1 & 78.08 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & -57.32 & 31.86 & 72.93 & 0.8131 & 23.68 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & 57.18 & 84.44 & 94.53 & 1 & 78.08 \\
+IA seule (E2) & Humain – investigation complète & 98.97 & 99.79 & 99.95 & 1 & 99.51 \\
+IA seule (E1) & Humain – investigation complète & 99.06 & 99.79 & 99.95 & 1 & 99.62 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & -61.12 & 29.53 & 71.05 & 0.7885 & 19.48 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & -74.3 & 28.2 & 70.8 & 0.7676 & 16.82 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & 52.37 & 83.63 & 94.04 & 0.9997 & 76.23 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & -64.26 & 27.36 & 69.82 & 0.77 & 17.96 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & 55.3 & 83.98 & 94.07 & 1 & 77 \\
+IA seule (E2) & Humain – investigation complète & 96.7 & 99.31 & 99.82 & 1 & 98.42 \\
+IA seule (E1) & Humain – investigation complète & 94.77 & 98.92 & 99.71 & 1 & 97.99 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & -54.87 & 31.69 & 72.4 & 0.8067 & 23.24 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & -64.04 & 30.65 & 72.16 & 0.7885 & 20.9 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & 54.52 & 84.36 & 94.54 & 0.9998 & 77.4 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & -55.41 & 31.35 & 72.15 & 0.8046 & 23.19 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & 56.87 & 84.61 & 94.57 & 1 & 78.07 \\
+IA seule (E2) & Humain – investigation complète & 98.97 & 99.78 & 99.94 & 1 & 99.5 \\
+IA seule (E1) & Humain – investigation complète & 98.71 & 99.72 & 99.93 & 1 & 99.48 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Extrapolated annual savings (kgCO$_2$e/yr)}
+\label{tab:annual}
+\begin{tabular}{llllll}
+\hline
+IA & référence & nature & p2.5 & médiane & p97.5 \\
+\hline
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -66.25 & 39.83 & 252.4 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & EXTRAPOLÉ & -101 & 36.15 & 249.5 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & EXTRAPOLÉ & 93.34 & 542.1 & 2073 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -67.21 & 38.85 & 251.2 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & EXTRAPOLÉ & 98.05 & 547.8 & 2080 \\
+IA seule (E2) & Humain – investigation complète & EXTRAPOLÉ & 143 & 665.4 & 2318 \\
+IA seule (E1) & Humain – investigation complète & EXTRAPOLÉ & 142.6 & 664.4 & 2316 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -65.6 & 41.91 & 256.1 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & EXTRAPOLÉ & -65.6 & 41.91 & 256.1 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & EXTRAPOLÉ & 100.1 & 537.2 & 2079 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -65.6 & 41.91 & 256.5 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & EXTRAPOLÉ & 100.1 & 537.2 & 2079 \\
+IA seule (E2) & Humain – investigation complète & EXTRAPOLÉ & 143.1 & 653.4 & 2308 \\
+IA seule (E1) & Humain – investigation complète & EXTRAPOLÉ & 143.3 & 653.5 & 2309 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -65.52 & 39.43 & 260.1 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & EXTRAPOLÉ & -86.87 & 37.2 & 258 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & EXTRAPOLÉ & 91.89 & 543.8 & 2036 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -68.34 & 37.04 & 258 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & EXTRAPOLÉ & 95.14 & 549.1 & 2043 \\
+IA seule (E2) & Humain – investigation complète & EXTRAPOLÉ & 139.5 & 663.1 & 2279 \\
+IA seule (E1) & Humain – investigation complète & EXTRAPOLÉ & 137.3 & 660.5 & 2277 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -58.43 & 42.27 & 266 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & EXTRAPOLÉ & -73.08 & 40.27 & 262.1 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & EXTRAPOLÉ & 95.86 & 547.7 & 2071 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & EXTRAPOLÉ & -58.76 & 41.87 & 265.7 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & EXTRAPOLÉ & 97.99 & 551.4 & 2079 \\
+IA seule (E2) & Humain – investigation complète & EXTRAPOLÉ & 143 & 663.5 & 2303 \\
+IA seule (E1) & Humain – investigation complète & EXTRAPOLÉ & 142.6 & 662.8 & 2303 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{ATT\&CK mapping metrics (mean over repeats; averaging described in the text)}
+\label{tab:mitre}
+\begin{tabular}{lllll}
+\hline
+metric & gpt-4o-2024-08-06\_multi\_agent & gpt-4o-2024-08-06\_single\_agent & gpt-4o-mini-2024-07-18\_multi\_agent & gpt-4o-mini-2024-07-18\_single\_agent \\
+\hline
+benign\_with\_techniques\_rate & 0.160 & 0.000 & 0.067 & 0.080 \\
+mitre\_exact\_match\_mal & 0.420 & 0.393 & 0.207 & 0.233 \\
+mitre\_f1\_micro & 0.659 & 0.687 & 0.396 & 0.473 \\
+mitre\_jaccard & 0.588 & 0.617 & 0.375 & 0.422 \\
+mitre\_jaccard\_mal & 0.635 & 0.617 & 0.387 & 0.439 \\
+mitre\_precision & 0.570 & 0.637 & 0.304 & 0.438 \\
+mitre\_precision\_macro\_mal & 0.699 & 0.687 & 0.472 & 0.541 \\
+mitre\_recall & 0.782 & 0.747 & 0.569 & 0.516 \\
+mitre\_recall\_macro\_mal & 0.800 & 0.767 & 0.597 & 0.550 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Four-agent vs single-agent pipeline: paired ratios (cost) and differences (quality), 95\% CI from a paired cluster bootstrap over alerts}
+\label{tab:paired}
+\begin{tabular}{llllllll}
+\hline
+model & quantity & kind & estimate & ci95\_low & ci95\_high & P(Δ>0) & n\_alerts \\
+\hline
+gpt-4o-2024-08-06 & total\_tokens & ratio multi/single (coût) & 3.803 & 3.752 & 3.853 & 1 & 75 \\
+gpt-4o-2024-08-06 & prompt\_tokens & ratio multi/single (coût) & 5.575 & 5.434 & 5.716 & 1 & 75 \\
+gpt-4o-2024-08-06 & completion\_tokens & ratio multi/single (coût) & 2.77 & 2.698 & 2.85 & 1 & 75 \\
+gpt-4o-2024-08-06 & latency\_s & ratio multi/single (coût) & 4.982 & 3.9 & 6.751 & 1 & 75 \\
+gpt-4o-2024-08-06 & E1\_Wh & ratio multi/single (coût) & 4 & 4 & 4 & 1 & 75 \\
+gpt-4o-2024-08-06 & E1\_scaled\_Wh & ratio multi/single (coût) & 3.228 & 3.169 & 3.292 & 1 & 75 \\
+gpt-4o-2024-08-06 & E2\_Wh & ratio multi/single (coût) & 2.968 & 2.898 & 3.043 & 1 & 75 \\
+gpt-4o-2024-08-06 & accuracy & difference multi − single (qualité) & 0 & 0 & 0 & 0 & 75 \\
+gpt-4o-2024-08-06 & f1 & difference multi − single (qualité) & 0 & 0 & 0 & 0 & 75 \\
+gpt-4o-2024-08-06 & mitre\_precision & difference multi − single (qualité) & -0.06678 & -0.1324 & -0.001131 & 0.0205 & 75 \\
+gpt-4o-2024-08-06 & mitre\_recall & difference multi − single (qualité) & 0.03556 & -0.01933 & 0.09375 & 0.8705 & 75 \\
+gpt-4o-2024-08-06 & mitre\_jaccard & difference multi − single (qualité) & -0.0287 & -0.09507 & 0.03854 & 0.21 & 75 \\
+gpt-4o-2024-08-06 & mitre\_recall\_macro\_mal & difference multi − single (qualité) & 0.03333 & -0.02564 & 0.09477 & 0.844 & 75 \\
+gpt-4o-mini-2024-07-18 & total\_tokens & ratio multi/single (coût) & 3.979 & 3.905 & 4.057 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & prompt\_tokens & ratio multi/single (coût) & 5.763 & 5.55 & 5.983 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & completion\_tokens & ratio multi/single (coût) & 2.924 & 2.865 & 2.983 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & latency\_s & ratio multi/single (coût) & 3.15 & 2.964 & 3.37 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & E1\_Wh & ratio multi/single (coût) & 4 & 4 & 4 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & E1\_scaled\_Wh & ratio multi/single (coût) & 2.983 & 2.925 & 3.041 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & E2\_Wh & ratio multi/single (coût) & 3.126 & 3.067 & 3.186 & 1 & 75 \\
+gpt-4o-mini-2024-07-18 & accuracy & difference multi − single (qualité) & 0.004444 & -0.02667 & 0.04 & 0.5185 & 75 \\
+gpt-4o-mini-2024-07-18 & f1 & difference multi − single (qualité) & 0.002951 & -0.01958 & 0.02947 & 0.5185 & 75 \\
+gpt-4o-mini-2024-07-18 & mitre\_precision & difference multi − single (qualité) & -0.1337 & -0.203 & -0.06367 & 0 & 75 \\
+gpt-4o-mini-2024-07-18 & mitre\_recall & difference multi − single (qualité) & 0.05333 & -0.01389 & 0.1228 & 0.9315 & 75 \\
+gpt-4o-mini-2024-07-18 & mitre\_jaccard & difference multi − single (qualité) & -0.04739 & -0.1166 & 0.01667 & 0.0765 & 75 \\
+gpt-4o-mini-2024-07-18 & mitre\_recall\_macro\_mal & difference multi − single (qualité) & 0.04667 & -0.03127 & 0.125 & 0.8805 & 75 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Verbose SIEM alerts vs single-line alerts: paired scaling factors}
+\label{tab:verbose}
+\begin{tabular}{lllll}
+\hline
+index & gpt-4o-2024-08-06\_multi\_agent & gpt-4o-2024-08-06\_single\_agent & gpt-4o-mini-2024-07-18\_multi\_agent & gpt-4o-mini-2024-07-18\_single\_agent \\
+\hline
+n\_alerts & 25 & 25 & 25 & 25 \\
+ratio\_prompt\_tokens & 6.628 & 8.313 & 6.591 & 8.322 \\
+ratio\_prompt\_tokens\_ci95 & 5.99 – 7.31 & 7.47 – 9.19 & 5.90 – 7.34 & 7.49 – 9.20 \\
+ratio\_completion\_tokens & 1.124 & 1.225 & 1.138 & 1.142 \\
+ratio\_completion\_tokens\_ci95 & 1.09 – 1.16 & 1.18 – 1.27 & 1.10 – 1.17 & 1.08 – 1.20 \\
+ratio\_total\_tokens & 4.17 & 4.101 & 4.188 & 3.998 \\
+ratio\_total\_tokens\_ci95 & 3.81 – 4.56 & 3.73 – 4.53 & 3.80 – 4.61 & 3.66 – 4.38 \\
+ratio\_E1\_scaled\_Wh & 1.641 & 1.617 & 1.24 & 1.214 \\
+ratio\_E1\_scaled\_Wh\_ci95 & 1.57 – 1.71 & 1.54 – 1.70 & 1.20 – 1.27 & 1.15 – 1.27 \\
+ratio\_E2\_Wh & 1.888 & 1.812 & 1.91 & 1.715 \\
+ratio\_E2\_Wh\_ci95 & 1.80 – 1.99 & 1.71 – 1.92 & 1.80 – 2.02 & 1.62 – 1.81 \\
+ratio\_latency\_s & 1.079 & 1.134 & 1.163 & 1.103 \\
+ratio\_latency\_s\_ci95 & 1.04 – 1.12 & 1.08 – 1.19 & 1.10 – 1.22 & 1.02 – 1.18 \\
+err\_input\_only\_\% & -5.621 & -10.73 & -5.969 & -6.659 \\
+err\_input\_only\_\%\_ci95 & -7.07 – -4.16 & -12.70 – -8.81 & -7.66 – -4.21 & -9.86 – -3.12 \\
+err\_proportional\_\% & 118.4 & 124.5 & 116.5 & 132.3 \\
+err\_proportional\_\%\_ci95 & 109.25 – 127.61 & 114.27 – 134.68 & 107.94 – 125.58 & 120.11 – 144.81 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Operational CO$_2$e reduction (\%) as a function of the displacement factor $\delta$ (Monte Carlo median and 95\% interval; break-even $\delta^*$)}
+\label{tab:displacement}
+\begin{tabular}{lllllllll}
+\hline
+index & référence & δ & p2.5 & médiane & p97.5 & P(réduction>0) & central (déterministe) & évité gCO2e/alerte (méd.) \\
+\hline
+0 & Human, L1 triage & 0 & -12.76 & -2.928 & -0.8304 & 0 & -5.413 & -0.4542 \\
+1 & Human, L1 triage & 0.25 & -21.23 & 4.708 & 16.25 & 0.6826 & 0.8372 & 0.6568 \\
+2 & Human, L1 triage & 0.5 & -34.17 & 13 & 34.37 & 0.75 & 7.087 & 1.753 \\
+3 & Human, L1 triage & 0.75 & -47.64 & 21.34 & 52.57 & 0.7734 & 13.34 & 2.863 \\
+4 & Human, L1 triage & 1 & -61.29 & 29.74 & 70.83 & 0.7835 & 19.59 & 3.983 \\
+5 & Human, L1 triage & repos (0.09 central) & -14.49 & -0.6917 & 6.614 & 0.4314 & -3.069 & -0.101 \\
+6 & Human, full investigation & 0 & -3.284 & -0.6699 & -0.1716 & 0 & -1.547 & -0.4542 \\
+7 & Human, full investigation & 0.25 & 12.13 & 20.39 & 23.23 & 0.9998 & 18.1 & 13.34 \\
+8 & Human, full investigation & 0.5 & 26.46 & 41.58 & 46.82 & 1 & 37.74 & 27.15 \\
+9 & Human, full investigation & 0.75 & 40.84 & 62.79 & 70.44 & 1 & 57.38 & 40.97 \\
+10 & Human, full investigation & 1 & 55.04 & 83.99 & 94.07 & 1 & 77.02 & 54.78 \\
+11 & Human, full investigation & repos (0.09 central) & 0.3575 & 6.519 & 12.93 & 0.9811 & 5.82 & 4.084 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Calibration of the E2 estimator against metered GPU energy (self-hosted open-weight model)}
+\label{tab:calibration}
+\begin{tabular}{llllll}
+\hline
+model & énergie mesurée & mesuré / E2 prédit & ci95\_low & ci95\_high & n\_alertes \\
+\hline
+Qwen/Qwen2.5-3B-Instruct & GPU brut & 0.5476 & 0.5211 & 0.5757 & 108 \\
+Qwen/Qwen2.5-3B-Instruct & GPU net du repos & 0.2871 & 0.273 & 0.3022 & 108 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[!t]
+\centering
+\caption{Projected lifecycle (operational + embodied) CO$_2$e and water reductions}
+\label{tab:lifecycle}
+\begin{tabular}{lllllllllllll}
+\hline
+IA & référence & nature & réduction CO2 cycle de vie \% (méd.) & p2.5 & p97.5 & P(réduction>0) & réduction eau \% (méd.) & eau p2.5 & eau p97.5 & réduction étendue \% (méd.) & étendue p2.5 & étendue p97.5 \\
+\hline
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & PROJECTION & 31.47 & -58.03 & 71.9 & 0.8005 & 29.26 & -61.9 & 70.48 & 30.54 & -59.25 & 71.31 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & PROJECTION & 29.51 & -76.31 & 71.63 & 0.7694 & 27.18 & -80.2 & 70.18 & 28.57 & -77.84 & 71.07 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & PROJECTION & 83.89 & 52.38 & 94.25 & 0.9997 & 83.38 & 51.2 & 93.94 & 83.66 & 51.87 & 94.11 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & PROJECTION & 31.12 & -58.69 & 71.72 & 0.7969 & 28.43 & -63.47 & 70.01 & 30.58 & -59.6 & 71.35 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & PROJECTION & 84.43 & 56.28 & 94.31 & 1 & 83.92 & 55.22 & 93.99 & 84.2 & 55.78 & 94.18 \\
+IA seule (E2) & Humain – investigation complète & PROJECTION & 99.62 & 98.69 & 99.88 & 1 & 99.17 & 96.95 & 99.76 & 99.43 & 97.96 & 99.83 \\
+IA seule (E1) & Humain – investigation complète & PROJECTION & 99.54 & 98.42 & 99.85 & 1 & 99 & 96.32 & 99.69 & 99.43 & 98.02 & 99.81 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & PROJECTION & 32.38 & -56.44 & 73.28 & 0.8163 & 31.63 & -57.8 & 72.76 & 32.08 & -56.96 & 73.04 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & PROJECTION & 32.38 & -56.44 & 73.28 & 0.8163 & 31.63 & -57.8 & 72.76 & 32.08 & -56.96 & 73.04 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & PROJECTION & 84.59 & 57.48 & 94.61 & 1 & 84.43 & 57.13 & 94.51 & 84.5 & 57.38 & 94.57 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & PROJECTION & 32.42 & -56.24 & 73.42 & 0.8166 & 31.71 & -57.52 & 72.86 & 32.3 & -56.49 & 73.26 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & PROJECTION & 84.59 & 57.48 & 94.61 & 1 & 84.43 & 57.13 & 94.51 & 84.5 & 57.38 & 94.57 \\
+IA seule (E2) & Humain – investigation complète & PROJECTION & 99.88 & 99.58 & 99.96 & 1 & 99.73 & 99.05 & 99.92 & 99.82 & 99.34 & 99.95 \\
+IA seule (E1) & Humain – investigation complète & PROJECTION & 99.88 & 99.63 & 99.96 & 1 & 99.75 & 99.14 & 99.92 & 99.86 & 99.53 & 99.95 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & PROJECTION & 31.42 & -57.71 & 72.2 & 0.8035 & 28.99 & -61.57 & 70.62 & 30.44 & -59.46 & 71.49 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & PROJECTION & 30.06 & -70.42 & 71.95 & 0.7827 & 27.79 & -74 & 70.38 & 29.1 & -71.93 & 71.29 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & PROJECTION & 84.06 & 53.41 & 94.24 & 0.9999 & 83.53 & 52.21 & 93.95 & 83.83 & 52.92 & 94.12 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & PROJECTION & 30.35 & -59.62 & 71.4 & 0.7958 & 26.68 & -65.23 & 69.08 & 29.59 & -60.98 & 70.83 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & PROJECTION & 84.46 & 56.27 & 94.31 & 1 & 83.92 & 55.01 & 93.99 & 84.22 & 55.77 & 94.16 \\
+IA seule (E2) & Humain – investigation complète & PROJECTION & 99.61 & 98.7 & 99.87 & 1 & 99.14 & 96.94 & 99.75 & 99.42 & 97.95 & 99.82 \\
+IA seule (E1) & Humain – investigation complète & PROJECTION & 99.39 & 97.97 & 99.79 & 1 & 98.66 & 95.35 & 99.58 & 99.23 & 97.42 & 99.75 \\
+Hybride IA (E2) + relecture humaine & Humain – triage L1 & PROJECTION & 32.27 & -53.69 & 72.75 & 0.8112 & 31.53 & -54.69 & 72.21 & 31.98 & -54.17 & 72.55 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – triage L1 & PROJECTION & 31.2 & -63.41 & 72.56 & 0.793 & 30.48 & -64.51 & 72.04 & 30.9 & -63.8 & 72.31 \\
+Hybride IA (E2) + relecture ajustée qualité & Humain – investigation complète & PROJECTION & 84.51 & 54.78 & 94.6 & 0.9998 & 84.33 & 54.43 & 94.52 & 84.44 & 54.65 & 94.56 \\
+Hybride IA (E1) + relecture humaine & Humain – triage L1 & PROJECTION & 32.16 & -53.96 & 72.65 & 0.8099 & 31.2 & -55.62 & 71.96 & 31.97 & -54.33 & 72.49 \\
+Hybride IA (E2) + relecture humaine & Humain – investigation complète & PROJECTION & 84.74 & 57.19 & 94.62 & 1 & 84.57 & 56.86 & 94.55 & 84.67 & 57.05 & 94.59 \\
+IA seule (E2) & Humain – investigation complète & PROJECTION & 99.88 & 99.58 & 99.96 & 1 & 99.73 & 99.04 & 99.92 & 99.81 & 99.35 & 99.94 \\
+IA seule (E1) & Humain – investigation complète & PROJECTION & 99.84 & 99.49 & 99.95 & 1 & 99.66 & 98.81 & 99.89 & 99.8 & 99.35 & 99.94 \\
+\hline
+\end{tabular}
+\end{table}

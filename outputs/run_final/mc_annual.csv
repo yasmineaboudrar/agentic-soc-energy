@@ -1,0 +1,29 @@
+model,IA,référence,nature,p2.5,médiane,p97.5
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-66.2454745576292,39.82825478246477,252.38561195770777
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,EXTRAPOLÉ,-100.95818548752165,36.14659644792469,249.4771400589161
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,EXTRAPOLÉ,93.34177873062288,542.1476541852328,2072.669167161335
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-67.21041712478073,38.847027544269054,251.21311076163084
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,EXTRAPOLÉ,98.05414397511456,547.811012576049,2079.629175594543
+gpt-4o-2024-08-06_multi_agent,IA seule (E2),Humain – investigation complète,EXTRAPOLÉ,142.98151028093028,665.3960838457406,2317.877943718526
+gpt-4o-2024-08-06_multi_agent,IA seule (E1),Humain – investigation complète,EXTRAPOLÉ,142.5808097090951,664.4085778486619,2315.9155500439433
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-65.5962414480407,41.9138098647841,256.0857232148445
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,EXTRAPOLÉ,-65.5962414480407,41.9138098647841,256.0857232148445
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,EXTRAPOLÉ,100.10552946948522,537.1558636135061,2079.3949235505975
+gpt-4o-2024-08-06_single_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-65.60006638127055,41.91089229592244,256.54967775086067
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,EXTRAPOLÉ,100.10552946948522,537.1558636135061,2079.3949235505975
+gpt-4o-2024-08-06_single_agent,IA seule (E2),Humain – investigation complète,EXTRAPOLÉ,143.1184216760827,653.4294364996636,2308.340812975587
+gpt-4o-2024-08-06_single_agent,IA seule (E1),Humain – investigation complète,EXTRAPOLÉ,143.29348760131785,653.458108662335,2308.872229585938
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-65.5183195463411,39.430202557502284,260.06435121437215
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,EXTRAPOLÉ,-86.86934998631098,37.19624196153387,258.03862774973203
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,EXTRAPOLÉ,91.88829837366335,543.7769982415965,2035.5587788708779
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-68.33861205441349,37.043898462122556,258.0491468509894
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,EXTRAPOLÉ,95.1353319026079,549.0944321877671,2043.167702435719
+gpt-4o-mini-2024-07-18_multi_agent,IA seule (E2),Humain – investigation complète,EXTRAPOLÉ,139.48649754065067,663.0645625816333,2279.392370268771
+gpt-4o-mini-2024-07-18_multi_agent,IA seule (E1),Humain – investigation complète,EXTRAPOLÉ,137.3050333791,660.4505948829024,2276.912999527696
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-58.43151855541261,42.26747876272087,265.9676452766665
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,EXTRAPOLÉ,-73.08005078967658,40.2655902212629,262.1064764464408
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,EXTRAPOLÉ,95.85848472940604,547.7151736335734,2070.9041324879627
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,EXTRAPOLÉ,-58.756483659363155,41.87303503858247,265.6818114124976
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,EXTRAPOLÉ,97.99057848426149,551.4024784366842,2079.3698975590232
+gpt-4o-mini-2024-07-18_single_agent,IA seule (E2),Humain – investigation complète,EXTRAPOLÉ,143.00122825549425,663.5224769045033,2303.235238826584
+gpt-4o-mini-2024-07-18_single_agent,IA seule (E1),Humain – investigation complète,EXTRAPOLÉ,142.63017248762023,662.761622118604,2302.799301019415

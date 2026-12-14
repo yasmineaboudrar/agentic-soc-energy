@@ -1,0 +1,29 @@
+model,IA,référence,nature,p2.5,médiane,p97.5,P(réduction>0)
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-67.21380932911968,26.348297322762406,68.95620411104696,0.75345
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-88.71266251611345,23.53103207796118,68.65867894708636,0.71455
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),48.00806461979065,82.50778258565285,93.62064449684017,0.9993
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-62.40918033420224,29.08510353877707,70.51518559855586,0.77825
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),53.45080715439141,83.24279000856978,93.70677365693403,1.0
+gpt-4o-2024-08-06_multi_agent,IA seule (E2),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),93.59626458681522,98.73166043059254,99.69661345280444,1.0
+gpt-4o-2024-08-06_multi_agent,IA seule (E1),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),96.26777263745103,99.20414951208218,99.78879492100491,1.0
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-58.97161227193508,30.84176323811517,72.18840875281015,0.8038
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-90.31901892130607,27.15931089217866,71.67687637336526,0.7492
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),48.43898367362086,83.2917974199571,94.24227083305128,0.99955
+gpt-4o-2024-08-06_single_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-57.31995112068597,31.83602120914656,72.9192462922667,0.8129
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),56.784689708484386,84.1955607540888,94.40461824217691,1.0
+gpt-4o-2024-08-06_single_agent,IA seule (E2),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),98.05482771056774,99.6132864308635,99.90751213614021,1.0
+gpt-4o-2024-08-06_single_agent,IA seule (E1),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),99.04845345500088,99.78922722027306,99.9447864516635,1.0
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-67.90324700129673,26.01869686664659,69.04162364826948,0.757
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-141.73562403929375,11.484794632839884,66.59646217137295,0.5916
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),35.257470108723126,79.67139325023189,93.1017251439807,0.99775
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-64.38649364639926,27.26095871817487,69.76538008344001,0.76915
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),53.55016595366138,83.19041671988614,93.6890381769802,0.99995
+gpt-4o-mini-2024-07-18_multi_agent,IA seule (E2),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),93.41025145098635,98.6911562976157,99.67871127845726,1.0
+gpt-4o-mini-2024-07-18_multi_agent,IA seule (E1),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),94.73838393490601,98.90564057524674,99.70346244089122,1.0
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-56.41299652129894,30.79786165203771,71.76381395879763,0.7996
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-127.1702015448257,18.155685403545096,69.9979336851318,0.64005
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),38.1888121099453,81.28212600404792,94.03795659274101,0.9985
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,ESTIMÉ (v4 entrelacé sans cache),-55.42952835936457,31.346587583198463,72.13102335135858,0.8045
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),56.379160882604495,84.42098949054602,94.43879148026939,1.0
+gpt-4o-mini-2024-07-18_single_agent,IA seule (E2),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),98.12456275269726,99.61409336309622,99.90542395285748,1.0
+gpt-4o-mini-2024-07-18_single_agent,IA seule (E1),Humain – investigation complète,ESTIMÉ (v4 entrelacé sans cache),98.6909469166978,99.71681708529513,99.92463877653911,1.0

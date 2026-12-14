@@ -1,0 +1,17 @@
+model,IA,référence,δ* (méd.),δ* p2.5,δ* p97.5,δ* central,"P(δ* > 1, jamais rentable)"
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,0.10216328499551004,0.015407615184365142,1.01,0.21651242861878553,0.2165
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,0.00810318666107431,0.0019182447133298999,0.047416339861313626,0.01968294805625323,0.0
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,0.11088687495722074,0.015723384309653355,1.01,0.2577528912128399,0.2476
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,0.008199290973196898,0.0019277035793718374,0.0492845438674247,0.01997347127479571,0.0004
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,0.032381819616532206,0.0049049155741545045,1.01,0.06889406599948644,0.18755
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,0.0025966266513198465,0.0005872612496036196,0.014744723949894158,0.00626309690904422,0.0
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,0.032381819616532206,0.0049049155741545045,1.01,0.06889406599948644,0.18755
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,0.0025966266513198465,0.0005872612496036196,0.014744723949894158,0.00626309690904422,0.0
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,0.10526097310766025,0.016126153552276316,1.01,0.22060203073802379,0.21145
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,0.008316550865828115,0.0020170095406703285,0.04761896080020627,0.020054730067093064,0.0
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,0.11096152712415884,0.01625313318127971,1.01,0.24694257172166845,0.2324
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,0.008378285810857658,0.0020241399240958843,0.04948722669264364,0.020251104412915274,0.0003
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,0.03386964507614099,0.004982536777426207,1.01,0.070495107019186,0.1933
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,0.0026552618500708617,0.0006267610521565418,0.015153519279580505,0.0064086460926532675,0.0
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,0.035380889061964946,0.0050257739535883115,1.01,0.07775195627116104,0.21145
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,0.002668043740129767,0.0006278811630464514,0.01569351090883339,0.006463487807382574,0.0002

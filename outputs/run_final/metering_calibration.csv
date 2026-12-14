@@ -1,0 +1,3 @@
+model,énergie mesurée,mesuré / E2 prédit,ci95_low,ci95_high,n_alertes
+Qwen/Qwen2.5-3B-Instruct,GPU brut,0.5475577479287895,0.5211236030769842,0.5757367264295957,108
+Qwen/Qwen2.5-3B-Instruct,GPU net du repos,0.2871490520566294,0.2730124988776196,0.3022115239325002,108

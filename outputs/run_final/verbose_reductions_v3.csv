@@ -1,0 +1,29 @@
+model,IA,référence,nature,p2.5,médiane,p97.5,P(réduction>0)
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-67.47384683909677,26.42571352660861,68.82849414532309,0.7543
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-129.3837228413843,15.210343075641102,67.28555988026994,0.62275
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",37.9950933525253,80.5429692407893,93.3093586804684,0.9983
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-62.30831717666363,29.142850797336912,70.5906872009519,0.77885
+gpt-4o-2024-08-06_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",53.51414802405649,83.27373514348287,93.70945877558997,1.0
+gpt-4o-2024-08-06_multi_agent,IA seule (E2),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",93.72737806533833,98.74989406073618,99.70635168166726,1.0
+gpt-4o-2024-08-06_multi_agent,IA seule (E1),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",96.28691515312231,99.21939491871996,99.79466320450778,1.0
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-58.82275735416766,30.900944266657433,72.23142511095382,0.8046
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-97.47165911123045,25.839096405957243,71.59391852455406,0.72945
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",46.23374350735229,83.0187769802613,94.26791948294078,0.9994
+gpt-4o-2024-08-06_single_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-57.294206190919816,31.85245094445471,72.94201145741408,0.8132
+gpt-4o-2024-08-06_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",56.81560575885944,84.21646818157407,94.40398704721531,1.0
+gpt-4o-2024-08-06_single_agent,IA seule (E2),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",98.14433364502938,99.62904509988138,99.91160441925818,1.0
+gpt-4o-2024-08-06_single_agent,IA seule (E1),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",99.06361817404715,99.79577828398745,99.9468988269471,1.0
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-67.29240887529608,26.096441713542557,69.11892147672434,0.75835
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-128.40249860892936,16.54232582453517,67.92310132219406,0.63915
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",38.58642314626494,80.77219934205806,93.34152322944473,0.99775
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-64.16057534884692,27.442478555834512,69.82227180659439,0.77045
+gpt-4o-mini-2024-07-18_multi_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",53.51056121010962,83.22528916088825,93.69172464962952,0.99995
+gpt-4o-mini-2024-07-18_multi_agent,IA seule (E2),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",93.59174240659253,98.7155184579301,99.68733939554218,1.0
+gpt-4o-mini-2024-07-18_multi_agent,IA seule (E1),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",94.79214493970737,98.93441906418107,99.716278190433,1.0
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-56.53127667975136,30.77252118721899,71.71649353779999,0.7987
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-122.02393523599939,20.42126197526825,70.19924447479866,0.66405
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture ajustée qualité,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",40.044147983284546,81.88958965140033,94.0039102932798,0.9989
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E1) + relecture humaine,Humain – triage L1,"ESTIMÉ (v3, toutes répétitions)",-55.41633498407511,31.350688359042895,72.12567932292316,0.80465
+gpt-4o-mini-2024-07-18_single_agent,Hybride IA (E2) + relecture humaine,Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",56.3475405984439,84.4273055247912,94.43984619875951,1.0
+gpt-4o-mini-2024-07-18_single_agent,IA seule (E2),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",98.1275702641204,99.61562370524469,99.9070082690004,1.0
+gpt-4o-mini-2024-07-18_single_agent,IA seule (E1),Humain – investigation complète,"ESTIMÉ (v3, toutes répétitions)",98.69684590432898,99.71914593230665,99.92599710894235,1.0

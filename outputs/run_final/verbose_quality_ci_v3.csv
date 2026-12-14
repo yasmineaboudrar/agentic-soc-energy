@@ -1,0 +1,13 @@
+model,metric,ci95_low,ci95_high
+gpt-4o-2024-08-06_multi_agent,mitre_precision,0.2628800895553473,0.40886754241926654
+gpt-4o-2024-08-06_multi_agent,mitre_precision_macro_mal,0.325,0.4840815972222223
+gpt-4o-2024-08-06_multi_agent,benign_with_techniques_rate,0.38095238095238093,1.0
+gpt-4o-2024-08-06_single_agent,mitre_precision,0.3644859813084112,0.6222666666666664
+gpt-4o-2024-08-06_single_agent,mitre_precision_macro_mal,0.4523809523809524,0.7037247474747474
+gpt-4o-2024-08-06_single_agent,benign_with_techniques_rate,0.06666666666666667,0.6666666666666666
+gpt-4o-mini-2024-07-18_multi_agent,mitre_precision,0.13705409915861205,0.30510325818660516
+gpt-4o-mini-2024-07-18_multi_agent,mitre_precision_macro_mal,0.1822173202614379,0.42864583333333317
+gpt-4o-mini-2024-07-18_multi_agent,benign_with_techniques_rate,0.3333333333333333,1.0
+gpt-4o-mini-2024-07-18_single_agent,mitre_precision,0.21086434573829532,0.4523809523809524
+gpt-4o-mini-2024-07-18_single_agent,mitre_precision_macro_mal,0.26734375,0.5515939153439152
+gpt-4o-mini-2024-07-18_single_agent,benign_with_techniques_rate,0.39361471861471864,1.0

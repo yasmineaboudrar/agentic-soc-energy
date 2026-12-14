@@ -1,0 +1,5 @@
+state,watts,minutes,device,notes
+active,,,PC + 2 écrans,triage scripté
+active,,,PC + 2 écrans,investigation scriptée
+idle,,,PC + 2 écrans,"session ouverte, aucune activité"
+sleep,,,PC + 2 écrans,veille

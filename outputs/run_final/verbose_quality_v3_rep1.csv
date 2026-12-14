@@ -1,0 +1,7 @@
+,single-line (same incidents),single-line (same incidents),single-line (same incidents),single-line (same incidents),single-line (same incidents),single-line (same incidents),verbose,verbose,verbose,verbose,verbose,verbose
+,accuracy,f1,mitre_recall,mitre_precision,mitre_precision_macro_mal,benign_with_techniques_rate,accuracy,f1,mitre_recall,mitre_precision,mitre_precision_macro_mal,benign_with_techniques_rate
+model,,,,,,,,,,,,
+gpt-4o-2024-08-06_multi_agent,1.0,1.0,0.8148148148148148,0.6285714285714286,0.8235294117647058,0.375,1.0,1.0,0.8148148148148148,0.3142857142857143,0.3764705882352941,0.75
+gpt-4o-2024-08-06_single_agent,1.0,1.0,0.7407407407407407,0.6896551724137931,0.7549019607843137,0.0,1.0,1.0,0.7037037037037037,0.5,0.5980392156862745,0.375
+gpt-4o-mini-2024-07-18_multi_agent,1.0,1.0,0.6666666666666666,0.4,0.6156862745098038,0.0,0.96,0.9714285714285714,0.5555555555555556,0.20833333333333334,0.28921568627450983,0.625
+gpt-4o-mini-2024-07-18_single_agent,0.96,0.9714285714285714,0.5555555555555556,0.5357142857142857,0.7058823529411765,0.125,1.0,1.0,0.5185185185185185,0.32558139534883723,0.392156862745098,0.625
