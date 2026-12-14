@@ -1,0 +1,9 @@
+state,watts,minutes,device,notes
+active,62.0,30,portable + 2 ecrans (1 mesure + 1 ajoute),triage: A1 42.0 + ecran B1 20.0
+active,66.0,30,portable + 2 ecrans (1 mesure + 1 ajoute),investigation: A2 46.0 + ecran B1 20.0
+idle,58.0,30,portable + 2 ecrans (1 mesure + 1 ajoute),repos: A3 38.0 + ecran B2 20.0
+poste1ecran_active,42.0,30,portable + 1 ecran,A1 0.100-0.121 kWh 08:09:57-08:39:57
+poste1ecran_active,46.0,30,portable + 1 ecran,A2 0.133-0.156 kWh 08:58:42-09:28:42
+poste1ecran_idle,38.0,30,portable + 1 ecran,A3 0.159-0.178 kWh 09:33:18-10:03:18
+ecran_active,20.0,30,ecran seul,B1 0.202-0.212 kWh 10:56:50-11:26:50
+ecran_idle,20.0,30,ecran seul,B2 0.191-0.201 kWh 10:24:03-10:54:03
