@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "server": "http://localhost:8000/v1",
+  "gpus": [
+    "Tesla T4"
+  ],
+  "driver": "580.178.04",
+  "idle_w": 31.719383333333333,
+  "rapl_zones": 0,
+  "prompt_version": "v2.0",
+  "max_tokens": {
+    "triage": 400,
+    "mitre": 500,
+    "investigation": 900,
+    "reporting": 1200,
+    "single": 2500
+  },
+  "seed": 42,
+  "repeats": 1,
+  "concurrency": [
+    1
+  ],
+  "started_utc": "2026-11-25T14:54:39.959633+00:00",
+  "simulated": false
+}
